@@ -1996,4 +1996,138 @@ It is designed for students with at least one year of Aerial Yoga experience, as
     googleFormLink:
       "https://docs.google.com/forms/d/e/1FAIpQLSc5cWjW9iKdPnO23riShdgpDgVJcupC11aYhuPqCMOTG62QJg/viewform?usp=publish-editor",
   },
+  //28
+  {
+    id: 28,
+    slug: "dynamics-rollups-cshapes-02-2027",
+    title: {
+      el: `Dynamics, Roll-Ups & C-Shapes`,
+
+      en: `Dynamics, Roll-Ups & C-Shapes`,
+    },
+    startDate: "2027-02-06",
+    date: {
+      el: `Σάββατο 06/02/2027`,
+
+      en: `Saturday 06/02/2027`,
+    },
+    time: {
+      el: `Ώρα: 17:30 - 20:30`,
+
+      en: `Time: 17:30 - 20:30`,
+    },
+    description: {
+      el: `Θα αναλύσουμε πώς να δημιουργείτε και να ελέγχετε την ορμή σε κινήσεις τύπου swing, fouettés, hulas και μεταβάσεις marimba. \n
+Θα δουλέψουμε πάνω στα roll-ups με διαφορετικές ταχύτητες και θα τελειοποιήσουμε τα σχήματα «C» (C-shapes) για μεγαλύτερη δύναμη και έλεγχο στις περιστροφές.`,
+
+      en: `We’ll break down how to generate and control momentum in swings, fouettés, hulas and marimba transitions.\n
+      We’ll work on roll-ups at different speeds and refine our C-shapes for more power and control in spins.`,
+    },
+    includes: [
+      {
+        el: `Δημιουργία & έλεγχος ορμής σε κινήσεις swing και fouettés`,
+        en: `Generating & controlling momentum in swings and fouettés`,
+      },
+      {
+        el: `Τεχνικές για hulas & μεταβάσεις marimba`,
+        en: `Techniques for hulas & marimba transitions`,
+      },
+      {
+        el: `Εξάσκηση σε roll-ups με διαφορετικές ταχύτητες`,
+        en: `Roll-ups practice at different speeds`,
+      },
+      {
+        el: `Τελειοποίηση σχημάτων «C» (C-shapes) για δύναμη & έλεγχο στις περιστροφές`,
+        en: `Refining C-shapes for greater power & control in spins`,
+      },
+    ],
+    instructors: [
+      {
+        el: `Lukas De Cadilhac`,
+
+        en: `Lukas De Cadilhac`,
+      },
+    ],
+    instructorDetails: {
+      el: `Λίγα λόγια για τον εισηγητή:\n
+      Ο Luca είναι καλλιτέχνης τσίρκο και δάσκαλος, με εξειδίκευση στις εναέριες τέχνες, τη γιόγκα και την ενεργητική ευλυγισία. Είναι απόφοιτος της σχολής τσίρκο FLIC στο Τορίνο και έχει εκπαιδευτεί στα εναέρια πανιά, το σχοινί και τους ιμάντες, καθώς και στη Hatha, τη Vinyasa και την Ashtanga yoga. Διαθέτει πιστοποιήσεις στη γιόγκα και την ευλυγισία, ενώ η διδασκαλία του συνδυάζει τη δύναμη, την κινητικότητα και τη σωματική επίγνωση, με ασκήσεις προσαρμοσμένες στο επίπεδο του κάθε συμμετέχοντα.`,
+
+      en: `A few words about the speaker:\n
+      Luca is a circus artist and teacher specialising in aerial arts, yoga and active flexibility. A graduate of FLIC Circus School in Turin, he trained in silks, rope and straps, as well as Hatha, Vinyasa and Ashtanga yoga. He’s certified in yoga and flexibility, and his teaching brings together strength, mobility and body awareness, with progressions adapted to each participant.`,
+    },
+    location: {
+      el: ``,
+
+      en: ``,
+    },
+    image: "/events/dynamics-roll-ups-&-c-shapes.webp",
+    imagePage: "/events/dynamics-roll-ups-&-c-shapes(2).webp",
+    googleFormLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSf3gAWrVHm-iY3kHV6VU2Ox2Aot9eep-z1-MZ7WEuXEzoAnqg/viewform?usp=publish-editor",
+  },
+  //29
+  {
+    id: 29,
+    slug: "entanglements-&-advanced-transitions-02-2027",
+    title: {
+      el: `Entanglements & Adnvanced Transitions`,
+
+      en: `Entanglements & Adnvanced Transitions`,
+    },
+    startDate: "2027-02-07",
+    date: {
+      el: `Κυριακή 07/02/2027`,
+
+      en: `Sunday 07/02/2027`,
+    },
+    time: {
+      el: `Ώρα: 11:00 - 14:00`,
+
+      en: `Time: 11:00 - 14:00`,
+    },
+    description: {
+      el: `Θα εξερευνήσουμε περίπλοκα τυλίγματα και κλειδώματα, δίνοντας έμφαση στην καθαρή είσοδο και έξοδο από αυτά. \n
+Θα δουλέψουμε πάνω σε διαβαθμίσεις ασκήσεων για εναέριες ρόδες (aerial cartwheels) και ανάποδα σάλτα, και στη συνέχεια θα συνδέσουμε πτώσεις, ανεβάσματα (roll-ups) και τυλίγματα σε μεγαλύτερες ακολουθίες, με ομαλές μεταβάσεις και έμφαση στη μουσικότητα.`,
+
+      en: `We’ll explore complex wraps and locks, with a focus on clean entries and exits. \n
+      We’ll work through progressions for aerial cartwheels and back saltos, then link drops, roll-ups and entanglements into longer sequences with smooth transitions and a focus on musicality.`,
+    },
+    includes: [
+      {
+        el: `Περίπλοκα τυλίγματα & κλειδώματα με καθαρές εισόδους και εξόδους`,
+        en: `Complex wraps & locks with clean entries and exits`,
+      },
+      {
+        el: `Διαβαθμίσεις ασκήσεων για εναέριες ρόδες (aerial cartwheels) & ανάποδα σάλτα`,
+        en: `Progressions for aerial cartwheels & back saltos`,
+      },
+      {
+        el: `Σύνδεση πτώσεων, roll-ups & τυλιγμάτων σε μεγαλύτερες ακολουθίες`,
+        en: `Linking drops, roll-ups & entanglements into longer sequences`,
+      },
+    ],
+    instructors: [
+      {
+        el: `Lukas De Cadilhac`,
+
+        en: `Lukas De Cadilhac`,
+      },
+    ],
+    instructorDetails: {
+      el: `Λίγα λόγια για τον εισηγητή:\n
+      Ο Luca είναι καλλιτέχνης τσίρκο και δάσκαλος, με εξειδίκευση στις εναέριες τέχνες, τη γιόγκα και την ενεργητική ευλυγισία. Είναι απόφοιτος της σχολής τσίρκο FLIC στο Τορίνο και έχει εκπαιδευτεί στα εναέρια πανιά, το σχοινί και τους ιμάντες, καθώς και στη Hatha, τη Vinyasa και την Ashtanga yoga. Διαθέτει πιστοποιήσεις στη γιόγκα και την ευλυγισία, ενώ η διδασκαλία του συνδυάζει τη δύναμη, την κινητικότητα και τη σωματική επίγνωση, με ασκήσεις προσαρμοσμένες στο επίπεδο του κάθε συμμετέχοντα.`,
+
+      en: `A few words about the speaker:\n
+      Luca is a circus artist and teacher specialising in aerial arts, yoga and active flexibility. A graduate of FLIC Circus School in Turin, he trained in silks, rope and straps, as well as Hatha, Vinyasa and Ashtanga yoga. He’s certified in yoga and flexibility, and his teaching brings together strength, mobility and body awareness, with progressions adapted to each participant.`,
+    },
+    location: {
+      el: ``,
+
+      en: ``,
+    },
+    image: "/events/entanglements-&-advanced-transitions-02-2027.webp",
+    imagePage: "/events/entanglements-&-advanced-transitions-02-2027(2).webp",
+    googleFormLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSf3gAWrVHm-iY3kHV6VU2Ox2Aot9eep-z1-MZ7WEuXEzoAnqg/viewform?usp=publish-editor",
+  },
 ];
