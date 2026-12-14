@@ -2068,7 +2068,7 @@ It is designed for students with at least one year of Aerial Yoga experience, as
   //29
   {
     id: 29,
-    slug: "entanglements-&-advanced-transitions-02-2027",
+    slug: "entanglements-advanced-transitions-02-2027",
     title: {
       el: `Entanglements & Adnvanced Transitions`,
 
