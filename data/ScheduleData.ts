@@ -17,29 +17,20 @@ export function timeToMinutes(time: string) {
 
 export function getGridRowStart(time: string) {
   return (
-    Math.floor(
-      (timeToMinutes(time) - scheduleStartHour * 60) /
-      minutesPerRow
-    ) + 2
+    Math.floor((timeToMinutes(time) - scheduleStartHour * 60) / minutesPerRow) +
+    2
   );
 }
 
-export function getGridRowSpan(
-  start: string,
-  end: string
-) {
+export function getGridRowSpan(start: string, end: string) {
   return Math.max(
     1,
-    Math.ceil(
-      (timeToMinutes(end) - timeToMinutes(start)) /
-      minutesPerRow
-    )
+    Math.ceil((timeToMinutes(end) - timeToMinutes(start)) / minutesPerRow),
   );
 }
 
 export const totalRows =
-  ((scheduleEndHour - scheduleStartHour) * 60) /
-  minutesPerRow;
+  ((scheduleEndHour - scheduleStartHour) * 60) / minutesPerRow;
 
 /* =========================================================
    DAYS
@@ -61,13 +52,9 @@ export type Day = (typeof days)[number];
    ROOMS
 ========================================================= */
 
-export const classRooms = [
-  "room-a",
-  "room-b",
-] as const;
+export const classRooms = ["room-a", "room-b"] as const;
 
-export type ClassRoom =
-  (typeof classRooms)[number];
+export type ClassRoom = (typeof classRooms)[number];
 
 /* =========================================================
    LEVELS
@@ -130,18 +117,15 @@ export interface ScheduleEntry {
 ========================================================= */
 
 export const getClassById = (classId: number) =>
-  classes.find(
-    (classData) => classData.id === classId
-  );
+  classes.find((classData) => classData.id === classId);
 
 /*
  * Μπορείς να το χρησιμοποιήσεις στα components:
  *
  * const classData = getScheduleClass(entry);
  */
-export const getScheduleClass = (
-  entry: ScheduleEntry
-) => getClassById(entry.classId);
+export const getScheduleClass = (entry: ScheduleEntry) =>
+  getClassById(entry.classId);
 
 /* =========================================================
    SCHEDULE
@@ -288,7 +272,7 @@ export const schedule: ScheduleEntry[] = [
      * Το κρατάω ως ξεχωριστό key για να μην
      * αλλάξουμε σιωπηλά τα δεδομένα.
      */
-    level: "level-1-dot-2",
+    level: "level-1-2",
 
     classRoom: "room-a",
   },
@@ -298,7 +282,7 @@ export const schedule: ScheduleEntry[] = [
     start: "18:30",
     end: "19:45",
     classId: 9,
-    level: "level-2-3",
+    level: "level-2",
     classRoom: "room-a",
   },
 
@@ -307,7 +291,7 @@ export const schedule: ScheduleEntry[] = [
     start: "20:00",
     end: "21:30",
     classId: 4,
-    level: "level-2-3",
+    level: "level-2",
     classRoom: "room-a",
   },
 
@@ -338,7 +322,7 @@ export const schedule: ScheduleEntry[] = [
     start: "10:15",
     end: "11:15",
     classId: 1,
-    level: "all-levels",
+    level: "level-2",
     classRoom: "room-a",
   },
 
@@ -542,7 +526,7 @@ export const schedule: ScheduleEntry[] = [
     start: "21:30",
     end: "22:30",
     classId: 1,
-    level: "level-2-3",
+    level: "level-2",
     classRoom: "room-b",
   },
 
@@ -571,8 +555,8 @@ export const schedule: ScheduleEntry[] = [
   {
     day: "tuesday",
     start: "19:00",
-    end: "20:15",
-    classId: 9,
+    end: "20:00",
+    classId: 1,
     level: "level-1-2",
     classRoom: "room-b",
   },
@@ -719,6 +703,15 @@ export const schedule: ScheduleEntry[] = [
     day: "friday",
     start: "20:30",
     end: "21:30",
+    classId: 1,
+    level: "level-1",
+    classRoom: "room-b",
+  },
+
+  {
+    day: "friday",
+    start: "21:30",
+    end: "22:30",
     classId: 1,
     level: "level-1",
     classRoom: "room-b",
