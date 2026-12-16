@@ -3,10 +3,7 @@ import NextLink from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
-import {
-  getLocale,
-  getTranslations,
-} from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
 import { events } from "@/data/EventData";
@@ -32,9 +29,7 @@ export async function generateMetadata({
 }: PageProps): Promise<Metadata> {
   const { slug } = await params;
 
-  const event = events.find(
-    (event) => event.slug === slug
-  );
+  const event = events.find((event) => event.slug === slug);
 
   if (!event) {
     return {
@@ -51,9 +46,7 @@ export async function generateMetadata({
   const description = tData(event.description);
 
   const shortDescription =
-    description.length > 155
-      ? `${description.slice(0, 155)}...`
-      : description;
+    description.length > 155 ? `${description.slice(0, 155)}...` : description;
 
   const eventUrl =
     locale === "en"
@@ -72,13 +65,13 @@ export async function generateMetadata({
 
       images: event.imagePage
         ? [
-          {
-            url: `${baseUrl}${event.imagePage}`,
-            width: 1200,
-            height: 630,
-            alt: title,
-          },
-        ]
+            {
+              url: `${baseUrl}${event.imagePage}`,
+              width: 1200,
+              height: 630,
+              alt: title,
+            },
+          ]
         : [],
 
       locale: locale === "en" ? "en_US" : "el_GR",
@@ -91,14 +84,10 @@ export async function generateMetadata({
    PAGE
 ========================================================= */
 
-export default async function EventDetailPage({
-  params,
-}: PageProps) {
+export default async function EventDetailPage({ params }: PageProps) {
   const { slug } = await params;
 
-  const event = events.find(
-    (event) => event.slug === slug
-  );
+  const event = events.find((event) => event.slug === slug);
 
   if (!event) {
     notFound();
@@ -152,19 +141,15 @@ export default async function EventDetailPage({
 
             <div className="flex flex-wrap gap-8 text-lg font-medium text-black/90">
               {/* Date */}
-              <div className="flex items-center gap-3">
-                <span className="text-[#B9007C]">
-                  ▸
-                </span>
+              <div className="flex items-center gap-3 text-white">
+                <span className="text-[#B9007C]">▸</span>
 
                 {eventDate}
               </div>
 
               {/* Time */}
-              <div className="flex items-center gap-3">
-                <span className="text-[#B9007C]">
-                  ▸
-                </span>
+              <div className="flex items-center gap-3 text-white">
+                <span className="text-[#B9007C]">▸</span>
 
                 {eventTime}
               </div>
@@ -172,9 +157,7 @@ export default async function EventDetailPage({
               {/* Location */}
               {eventLocation && (
                 <div className="flex items-center gap-3">
-                  <span className="text-[#B9007C]">
-                    ▸
-                  </span>
+                  <span className="text-[#B9007C]">▸</span>
 
                   {eventLocation}
                 </div>
@@ -207,27 +190,20 @@ export default async function EventDetailPage({
 
             {event.includes.length > 0 && (
               <section className="rounded-[2.5rem] border border-black/5 bg-white p-8 shadow-sm md:p-12">
-                <h3 className="mb-10 text-2xl font-bold">
-                  {t("includes")}
-                </h3>
+                <h3 className="mb-10 text-2xl font-bold">{t("includes")}</h3>
 
                 <ul className="grid grid-cols-1 gap-6 md:grid-cols-2">
-                  {event.includes.map(
-                    (item, index) => (
-                      <li
-                        key={index}
-                        className="flex items-start gap-4"
-                      >
-                        <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#B9007C] text-[10px] text-white">
-                          ✓
-                        </span>
+                  {event.includes.map((item, index) => (
+                    <li key={index} className="flex items-start gap-4">
+                      <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#B9007C] text-[10px] text-white">
+                        ✓
+                      </span>
 
-                        <span className="leading-snug text-neutral-600">
-                          {tData(item)}
-                        </span>
-                      </li>
-                    )
-                  )}
+                      <span className="leading-snug text-neutral-600">
+                        {tData(item)}
+                      </span>
+                    </li>
+                  ))}
                 </ul>
               </section>
             )}
@@ -247,27 +223,24 @@ export default async function EventDetailPage({
                 </h3>
 
                 <div className="flex flex-col gap-4">
-                  {event.instructors.map(
-                    (instructor, index) => {
-                      const instructorName =
-                        tData(instructor);
+                  {event.instructors.map((instructor, index) => {
+                    const instructorName = tData(instructor);
 
-                      return (
-                        <div
-                          key={index}
-                          className="group flex items-center gap-4"
-                        >
-                          <div className="flex h-12 w-12 items-center justify-center rounded-full border border-neutral-200 bg-neutral-100 text-lg font-bold text-[#B9007C] transition-colors group-hover:bg-[#B9007C] group-hover:text-white">
-                            {instructorName.charAt(0)}
-                          </div>
-
-                          <span className="font-medium text-neutral-800">
-                            {instructorName}
-                          </span>
+                    return (
+                      <div
+                        key={index}
+                        className="group flex items-center gap-4"
+                      >
+                        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-neutral-200 bg-neutral-100 text-lg font-bold text-[#B9007C] transition-colors group-hover:bg-[#B9007C] group-hover:text-white">
+                          {instructorName.charAt(0)}
                         </div>
-                      );
-                    }
-                  )}
+
+                        <span className="font-medium text-neutral-800">
+                          {instructorName}
+                        </span>
+                      </div>
+                    );
+                  })}
                 </div>
 
                 {/* Instructor Details */}
